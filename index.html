@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'>
+<title>Messagerie V2</title>
+<link rel='stylesheet' href='style.css'></head><body>
+<h1>Messagerie V2</h1>
+<div id='auth'>
+<input id='u' placeholder='Pseudo'>
+<input id='p' placeholder='Mot de passe' type='password'>
+<button onclick='register()'>Inscription</button>
+<button onclick='login()'>Connexion</button>
+</div>
+<div id='chat'>
+<div id='messages'></div>
+<input id='msg'><button onclick='sendMsg()'>Envoyer</button>
+</div>
+<script src='/socket.io/socket.io.js'></script>
+<script src='app.js'></script></body></html>
